@@ -1,0 +1,16 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/"
+  to = "/.netlify/functions/gateway"
+  status = 200
+
+[[redirects]]
+  from = "/gateway/telemetry"
+  to = "/.netlify/functions/gateway"
+  status = 200
